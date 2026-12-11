@@ -22,7 +22,7 @@
     ffmpeg
     miller
     bottom
-    yq
+    yq-go
 
     # indirect
     starship
@@ -36,6 +36,7 @@
     pre-commit
     opentofu
     dbmate
+    bend2
 
     # GUI
     vscode
